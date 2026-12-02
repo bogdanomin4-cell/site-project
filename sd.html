@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-wrapper" id="top">
+    <header class="header">
+      <div class="header-left">
+        <button class="menu-btn" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a href="#top" class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E1E1E" stroke-width="2">
+            <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/>
+            <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/>
+            <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/>
+            <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/>
+            <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="header-right">
+        <nav class="nav">
+          <a href="#" class="nav-link active">Products</a>
+          <a href="#" class="nav-link">Solutions</a>
+          <a href="#" class="nav-link">Community</a>
+          <a href="#" class="nav-link">Resources</a>
+          <a href="#" class="nav-link">Pricing</a>
+          <a href="#contact-footer" class="nav-link">Contact</a>
+          <a href="#links-footer" class="nav-link">Link</a>
+        </nav>
+        <div class="auth-buttons">
+          <button class="btn btn-outline">Sign in</button>
+          <button class="btn btn-dark">Register</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <div class="hero-header">
+        <h1 class="hero-title">Title</h1>
+        <p class="hero-subtitle">Subtitle</p>
+      </div>
+
+      <form class="contact-card">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Value">
+        </div>
+
+        <div class="form-group">
+          <label for="surname">Surname</label>
+          <input type="text" id="surname" placeholder="Value">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Value">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="3" placeholder="Value"></textarea>
+        </div>
+        <button type="submit" class="btn btn-dark btn-full">Submit</button>
+      </form>
+    </section>
+    <section class="reviews-section">
+      <h2 class="section-title">Latest reviews</h2>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars">☆ ☆ ☆ ☆ ☆</div>
+          <h3 class="review-title">Review title</h3>
+          <p class="review-body">Review body</p>
+          <div class="reviewer">
+            <div class="avatar"></div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Reviewer name</span>
+              <span class="reviewer-date">Date</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">☆ ☆ ☆ ☆ ☆</div>
+          <h3 class="review-title">Review title</h3>
+          <p class="review-body">Review body</p>
+          <колбаса>
+          <div class="reviewer">
+            <div class="avatar"></div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Reviewer name</span>
+              <span class="reviewer-date">Date</span>
+            </div>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars">☆ ☆ ☆ ☆ ☆</div>
+          <h3 class="review-title">Review title</h3>
+          <p class="review-body">Review body</p>
+          <div class="reviewer">
+            <div class="avatar"></div>
+            <div class="reviewer-info">
+              <span class="reviewer-name">Reviewer name</span>
+              <span class="reviewer-date">Date</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <footer class="footer" id="contact-footer">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E1E1E" stroke-width="2">
+            <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/>
+            <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/>
+            <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/>
+            <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/>
+            <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/>
+          </svg>
+        </a>
+        <div class="social-links">
+          <a href="#" aria-label="X">𝕏</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="footer-columns" id="links-footer">
+        <div class="footer-col">
+          <h4>Use cases</h4>
+          <ul>
+            <li><a href="#">UI design</a></li>
+            <li><a href="#">UX design</a></li>
+            <li><a href="#">Wireframing</a></li>
+            <li><a href="#">Diagramming</a></li>
+            <li><a href="#">Brainstorming</a></li>
+            <li><a href="#">Online whiteboard</a></li>
+            <li><a href="#">Team collaboration</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#">Design</a></li>
+            <li><a href="#">Prototyping</a></li>
+            <li><a href="#">Development features</a></li>
+            <li><a href="#">Design systems</a></li>
+            <li><a href="#">Collaboration features</a></li>
+            <li><a href="#">Design process</a></li>
+            <li><a href="#">FigJam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Best practices</a></li>
+            <li><a href="#">Colors</a></li>
+            <li><a href="#">Color wheel</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Developers</a></li>
+            <li><a href="#">Resource library</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>
